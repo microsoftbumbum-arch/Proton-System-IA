@@ -1,0 +1,14 @@
+{
+  "name": "proton-system-public",
+  "version": "1.10.3-public",
+  "private": true,
+  "description": "Recorte público do Proton System para demonstração técnica e portfólio.",
+  "type": "module",
+  "scripts": {
+    "check": "find src -name \"*.js\" -type f -exec node --check {} \\;",
+    "test": "npm run check && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
